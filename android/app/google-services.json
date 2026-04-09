@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "864708976155",
+    "project_id": "activity13-auth",
+    "storage_bucket": "activity13-auth.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:864708976155:android:8b1f6e53762b54c0db62be",
+        "android_client_info": {
+          "package_name": "com.example.activity13_auth"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCv-4lwSC59JRjbyp3kW3fpZDiC81m0k7c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
